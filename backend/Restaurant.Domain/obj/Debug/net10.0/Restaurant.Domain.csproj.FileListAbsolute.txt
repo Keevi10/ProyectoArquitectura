@@ -1,0 +1,11 @@
+D:\PoryectoArquitectura\backend\Restaurant.Domain\bin\Debug\net10.0\Restaurant.Domain.deps.json
+D:\PoryectoArquitectura\backend\Restaurant.Domain\bin\Debug\net10.0\Restaurant.Domain.dll
+D:\PoryectoArquitectura\backend\Restaurant.Domain\bin\Debug\net10.0\Restaurant.Domain.pdb
+D:\PoryectoArquitectura\backend\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\PoryectoArquitectura\backend\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.AssemblyInfoInputs.cache
+D:\PoryectoArquitectura\backend\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.AssemblyInfo.cs
+D:\PoryectoArquitectura\backend\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.csproj.CoreCompileInputs.cache
+D:\PoryectoArquitectura\backend\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.dll
+D:\PoryectoArquitectura\backend\Restaurant.Domain\obj\Debug\net10.0\refint\Restaurant.Domain.dll
+D:\PoryectoArquitectura\backend\Restaurant.Domain\obj\Debug\net10.0\Restaurant.Domain.pdb
+D:\PoryectoArquitectura\backend\Restaurant.Domain\obj\Debug\net10.0\ref\Restaurant.Domain.dll

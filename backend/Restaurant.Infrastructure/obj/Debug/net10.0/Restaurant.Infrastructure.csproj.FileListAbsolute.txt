@@ -1,0 +1,17 @@
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.csproj.AssemblyReference.cache
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.AssemblyInfoInputs.cache
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.AssemblyInfo.cs
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.csproj.CoreCompileInputs.cache
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Infrastructure.deps.json
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Infrastructure.dll
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Infrastructure.pdb
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Application.dll
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Domain.dll
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Application.pdb
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\bin\Debug\net10.0\Restaurant.Domain.pdb
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\obj\Debug\net10.0\Restaura.93EDDBD4.Up2Date
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.dll
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\obj\Debug\net10.0\refint\Restaurant.Infrastructure.dll
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\obj\Debug\net10.0\Restaurant.Infrastructure.pdb
+D:\PoryectoArquitectura\backend\Restaurant.Infrastructure\obj\Debug\net10.0\ref\Restaurant.Infrastructure.dll
